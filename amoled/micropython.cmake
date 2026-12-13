@@ -13,6 +13,9 @@ target_sources(usermod_amoled INTERFACE
 # Add the current directory as an include directory.
 target_include_directories(usermod_amoled INTERFACE
     ${IDF_PATH}/components/esp_lcd/include/
+    ${IDF_PATH}/components/esp_hal_lcd/include/
+    ${IDF_PATH}/components/esp_driver_parlio/include
+    ${IDF_PATH}/components/esp_hal_parlio/include
     ${CMAKE_CURRENT_LIST_DIR}
     )
 
