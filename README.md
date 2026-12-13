@@ -6,6 +6,8 @@
 
 --------------------------------------------------------------------------------------------------
 
+**Updated 13/12/2026 : NEW MICROPYTHON 1.29 VERSION, BUILD IS NOW DONE WITH ESP-IDF 6.1.0**
+
 **Updated 10/05/2026 : NEW MICROPYTHON 1.28 VERSION AND NEW BETA (ACCELERATED TTF DRAWING)**
 
 **Updated 05/01/2026 : ARTEFACTS GONE AWAY...**
@@ -43,8 +45,8 @@ be able to get my micropythons projects working whether on PICO + ST7789 or ESP3
 
 Latest firmware is build with
 ```
-Micropython 1.28.0
-ESP IDF toolchain 5.5.2
+Micropython 1.29.0
+ESP IDF toolchain 6.1.0
 ```
 
 > [!NOTE]
