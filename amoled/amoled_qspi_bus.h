@@ -1,7 +1,14 @@
 #ifndef __amoled_qspi_bus_H__
 #define __amoled_qspi_bus_H__
 
+#include "esp_idf_version.h"
+
 #include "mphalport.h"
+
+#if ESP_IDF_VERSION >= ESP_IDF_VERSION_VAL(6, 0, 0)
+    #include "hal/lcd_types.h"
+#endif
+
 #include "py/obj.h"
 #include "esp_lcd_panel_io.h"
 #include "driver/spi_master.h"
