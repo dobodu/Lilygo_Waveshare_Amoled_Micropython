@@ -6,7 +6,7 @@
 
 --------------------------------------------------------------------------------------------------
 
-**Updated 13/12/2026 : NEW MICROPYTHON 1.29 VERSION, BUILD IS NOW DONE WITH ESP-IDF 6.1.0**
+**Updated 13/12/2026 : NEW TEST VERSION WITH MICROPYTHON 1.30 PREVIEW, BUILD WITH ESP-IDF 6.1.1**
 
 **Updated 10/05/2026 : NEW MICROPYTHON 1.28 VERSION AND NEW BETA (ACCELERATED TTF DRAWING)**
 
