@@ -1,9 +1,11 @@
 firmware_2026_12_13.bin
 
-New release with commit proposed by Ubidefeo, improving color management. 
+New release candidate with commit proposed by Ubidefeo, improving color management. 
+
+BUGGY for now...
 
 MicroPython Version :  MicroPython v1.30 Preview
-ESP-IDF Version : 6.1.0
+ESP-IDF Version : 6.1.1
 BOARD : LILYGO T4-S3 with ESP32S3 (but work with every Amoled boards)
 
 ===============================================================================
